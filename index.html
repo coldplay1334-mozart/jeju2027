@@ -4,6 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
 <title>2027 濟州島 4 日互動旅遊地圖｜五福旅遊 27JK101ITK</title>
+<meta name="description" content="2027/01/01–01/04 高雄直飛濟州島 4 日遊互動地圖、台灣虎航 IT670/IT671 班機時間、飯店資訊與冬季行前檢查清單。">
+<meta name="theme-color" content="#0369A1">
+<!-- Open Graph / LINE 連結預覽卡片 -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://coldplay1334-mozart.github.io/jeju2027/">
+<meta property="og:title" content="2027 濟州島 4 日互動旅遊地圖（01/01–01/04）">
+<meta property="og:description" content="五福旅遊 27JK101ITK｜高雄直飛濟州（IT670／IT671）、每日互動路線地圖、飯店導航與行前必備清單。">
 <style>
   :root {
     --bg: #F4F7FB;
@@ -46,7 +53,7 @@
   .hero {
     background: linear-gradient(135deg, #0C4A6E 0%, #0369A1 55%, #0284C7 100%);
     color: #fff;
-    padding: 22px 18px 20px;
+    padding: 20px 16px 18px;
     position: relative;
     overflow: hidden;
   }
@@ -55,8 +62,8 @@
     position: absolute;
     right: -40px;
     top: -40px;
-    width: 190px;
-    height: 190px;
+    width: 180px;
+    height: 180px;
     border-radius: 50%;
     background: radial-gradient(circle, rgba(255,255,255,0.16) 0%, rgba(255,255,255,0) 70%);
     pointer-events: none;
@@ -68,88 +75,75 @@
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    gap: 12px;
+    gap: 10px;
   }
   .hero-badges {
     display: flex;
     flex-wrap: wrap;
-    gap: 8px;
+    gap: 6px;
     margin-bottom: 8px;
   }
   .badge {
     display: inline-flex;
     align-items: center;
-    gap: 5px;
-    font-size: 12px;
-    font-weight: 600;
-    padding: 4px 10px;
+    gap: 4px;
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 4px 9px;
     border-radius: 999px;
     background: rgba(255,255,255,0.18);
-    backdrop-filter: blur(6px);
+  }
+  .badge.safe {
+    background: rgba(16, 185, 129, 0.25);
+    border: 1px solid rgba(167, 243, 208, 0.45);
   }
   .hero h1 {
-    font-size: clamp(20px, 4.5vw, 28px);
+    font-size: clamp(19px, 4.5vw, 27px);
     font-weight: 800;
     letter-spacing: 0.02em;
     line-height: 1.3;
   }
   .hero-sub {
     font-size: 13px;
-    opacity: 0.9;
+    opacity: 0.92;
     margin-top: 4px;
   }
-  .hero-meta {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    align-items: center;
-  }
-  .privacy-btn {
-    border: 1px solid rgba(255,255,255,0.38);
-    background: rgba(255,255,255,0.14);
-    color: #fff;
-    padding: 7px 12px;
-    border-radius: 10px;
-    font-size: 12px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: all 0.2s;
-  }
-  .privacy-btn:hover { background: rgba(255,255,255,0.24); }
-  .privacy-btn.active { background: #F59E0B; border-color: #F59E0B; color: #1E293B; }
 
   /* Sticky Navigation */
   .nav-wrap {
     position: sticky;
     top: 0;
     z-index: 40;
-    background: rgba(255, 255, 255, 0.92);
+    background: rgba(255, 255, 255, 0.95);
     backdrop-filter: blur(10px);
     border-bottom: 1px solid var(--border);
   }
   .nav-inner {
     max-width: 1200px;
     margin: 0 auto;
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     gap: 6px;
-    padding: 8px 14px;
+    padding: 8px 10px;
   }
   .nav-tab {
-    flex: 1;
     border: none;
     background: transparent;
     color: var(--text-muted);
     font-size: 14px;
-    font-weight: 700;
-    padding: 10px 8px;
+    font-weight: 800;
+    padding: 10px 6px;
     border-radius: 12px;
     cursor: pointer;
     transition: all 0.2s;
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 6px;
+    gap: 5px;
     white-space: nowrap;
+  }
+  @media (max-width: 420px) {
+    .nav-tab { font-size: 12.5px; padding: 9px 4px; gap: 3px; }
   }
   .nav-tab:hover { background: var(--surface-soft); color: var(--text); }
   .nav-tab.active {
@@ -161,14 +155,14 @@
   /* Main Container */
   .container {
     max-width: 1200px;
-    margin: 18px auto 0;
-    padding: 0 14px;
+    margin: 16px auto 0;
+    padding: 0 12px;
   }
   .panel { display: none; }
-  .panel.active { display: block; animation: fadeIn 0.25s ease; }
+  .panel.active { display: block; animation: fadeIn 0.22s ease; }
   @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
 
-  /* Quick Flight Banner on Map Tab */
+  /* Quick Flight Banner */
   .flight-strip {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -194,8 +188,8 @@
     color: #fff;
     white-space: nowrap;
   }
-  .flight-pill-main { font-size: 13px; font-weight: 700; color: var(--text); }
-  .flight-pill-sub { font-size: 12px; color: var(--text-light); }
+  .flight-pill-main { font-size: 13px; font-weight: 800; color: var(--text); }
+  .flight-pill-sub { font-size: 12px; color: var(--text-light); margin-top: 2px; }
 
   /* Map + Itinerary Layout */
   .map-layout {
@@ -223,14 +217,14 @@
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    gap: 10px;
+    gap: 8px;
   }
   .card-title {
-    font-size: 16px;
+    font-size: 15.5px;
     font-weight: 800;
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 7px;
   }
 
   /* Day Filter Pills */
@@ -238,7 +232,7 @@
     display: flex;
     flex-wrap: wrap;
     gap: 6px;
-    padding: 12px 14px;
+    padding: 11px 12px;
     background: var(--surface-soft);
     border-bottom: 1px solid var(--border);
   }
@@ -246,12 +240,12 @@
     border: 1px solid var(--border);
     background: #fff;
     color: var(--text-muted);
-    font-size: 12.5px;
+    font-size: 12px;
     font-weight: 700;
-    padding: 6px 11px;
+    padding: 6px 10px;
     border-radius: 999px;
     cursor: pointer;
-    transition: all 0.2s;
+    transition: all 0.18s;
     display: inline-flex;
     align-items: center;
     gap: 5px;
@@ -266,46 +260,61 @@
   .day-btn[data-day="4"].active { background: var(--day4); }
   .day-btn.hotel-toggle.active { background: var(--hotel); color: #fff; border-color: transparent; }
 
+  /* Horizontal Map Controls Bar (No longer overlays Jeju East Coast!) */
+  .map-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    padding: 8px 12px;
+    background: #F1F5F9;
+    border-bottom: 1px solid var(--border);
+  }
+  .map-toolbar-btns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .map-ctrl-btn {
+    background: #fff;
+    border: 1px solid #CBD5E1;
+    border-radius: 9px;
+    padding: 5px 10px;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--text);
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .map-ctrl-btn:hover { background: #E2E8F0; }
+  .map-ctrl-btn:active { transform: scale(0.97); }
+  .pan-hint {
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--primary-dark);
+  }
+
   /* SVG Map Container */
   .svg-stage {
     position: relative;
     background: linear-gradient(180deg, #D9F0FD 0%, #BAE6FD 55%, #A5DDF9 100%);
     user-select: none;
-    touch-action: manipulation;
+    overflow: hidden;
   }
+  .svg-stage.can-pan { cursor: grab; touch-action: none; }
+  .svg-stage.dragging { cursor: grabbing; touch-action: none; }
   #jejuMapSvg {
     width: 100%;
     height: auto;
     display: block;
     max-height: 560px;
   }
-  .map-controls {
-    position: absolute;
-    right: 12px;
-    top: 12px;
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-    z-index: 10;
-  }
-  .map-ctrl-btn {
-    background: rgba(255,255,255,0.94);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 6px 10px;
-    font-size: 12px;
-    font-weight: 700;
-    color: var(--text);
-    cursor: pointer;
-    box-shadow: 0 2px 8px rgba(15,23,42,0.1);
-    transition: all 0.15s;
-  }
-  .map-ctrl-btn:hover { background: #fff; transform: translateY(-1px); }
 
   /* SVG Animated Route */
   .route-path {
     fill: none;
-    stroke-width: 3.4;
+    stroke-width: 3.2;
     stroke-linecap: round;
     stroke-linejoin: round;
     stroke-dasharray: 8 7;
@@ -316,21 +325,20 @@
     to { stroke-dashoffset: -300; }
   }
 
-  .map-marker { cursor: pointer; transition: transform 0.2s ease; }
+  .map-marker { cursor: pointer; }
   .map-marker:hover .pin-circle { stroke-width: 3.5; }
   .marker-pulse {
     fill: none;
     stroke-width: 2.5;
     opacity: 0;
-    transform-origin: center;
   }
   .map-marker.selected .marker-pulse {
     opacity: 0.9;
     animation: pulseRing 1.5s ease-out infinite;
   }
   @keyframes pulseRing {
-    0% { r: 13; opacity: 0.9; }
-    100% { r: 26; opacity: 0; }
+    0% { r: 12; opacity: 0.9; }
+    100% { r: 25; opacity: 0; }
   }
 
   /* Selected Spot Drawer below Map */
@@ -348,7 +356,7 @@
     margin-bottom: 6px;
   }
   .spot-detail-title {
-    font-size: 16px;
+    font-size: 15.5px;
     font-weight: 800;
     color: var(--text);
   }
@@ -404,7 +412,7 @@
 
   /* Itinerary List Panel */
   .itinerary-scroll {
-    max-height: 700px;
+    max-height: 730px;
     overflow-y: auto;
     padding: 12px 14px;
   }
@@ -424,7 +432,7 @@
     color: #fff;
     margin-bottom: 10px;
   }
-  .day-heading h3 { font-size: 15px; font-weight: 800; }
+  .day-heading h3 { font-size: 14.5px; font-weight: 800; }
   .day-weather { font-size: 12px; font-weight: 600; opacity: 0.95; }
 
   .spot-item {
@@ -439,7 +447,7 @@
     gap: 10px;
     align-items: flex-start;
   }
-  .spot-item:hover { border-color: #94A3B8; transform: translateY(-1px); }
+  .spot-item:hover { border-color: #94A3B8; }
   .spot-item.active {
     border-color: var(--primary);
     background: #F0F9FF;
@@ -459,8 +467,29 @@
     margin-top: 2px;
   }
   .spot-info { flex: 1; min-width: 0; }
+  .spot-top-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 8px;
+  }
   .spot-name { font-size: 14px; font-weight: 800; color: var(--text); }
-  .spot-tag-row { display: flex; flex-wrap: wrap; gap: 5px; margin: 3px 0 4px; }
+  .spot-mini-nav {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--primary-dark);
+    background: #E0F2FE;
+    padding: 3px 8px;
+    border-radius: 8px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .spot-mini-nav:hover { background: #BAE6FD; }
+  .spot-tag-row { display: flex; flex-wrap: wrap; gap: 5px; margin: 4px 0; }
   .mini-tag {
     font-size: 11px;
     font-weight: 700;
@@ -486,7 +515,7 @@
   /* Flights & Hotels Tab */
   .grid-2 {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 16px;
     margin-bottom: 16px;
   }
@@ -515,18 +544,11 @@
     margin-bottom: 14px;
   }
   .bp-airport { text-align: center; }
-  .bp-code { font-size: 28px; font-weight: 900; letter-spacing: 0.04em; color: var(--text); line-height: 1.1; }
+  .bp-code { font-size: 27px; font-weight: 900; letter-spacing: 0.04em; color: var(--text); line-height: 1.1; }
   .bp-city { font-size: 12px; color: var(--text-light); font-weight: 600; }
-  .bp-time { font-size: 17px; font-weight: 800; color: var(--primary-dark); margin-top: 4px; }
-  .bp-mid {
-    flex: 1;
-    text-align: center;
-    position: relative;
-  }
-  .bp-line {
-    border-top: 2px dashed #CBD5E1;
-    margin: 6px 0;
-  }
+  .bp-time { font-size: 16.5px; font-weight: 800; color: var(--primary-dark); margin-top: 4px; }
+  .bp-mid { flex: 1; text-align: center; }
+  .bp-line { border-top: 2px dashed #CBD5E1; margin: 6px 0; }
   .bp-duration { font-size: 12px; font-weight: 700; color: var(--text-muted); }
   .bp-meta-list {
     list-style: none;
@@ -576,11 +598,33 @@
     gap: 10px;
   }
   .contact-title { font-size: 14px; font-weight: 800; }
-  .contact-sub { font-size: 12.5px; color: var(--text-muted); }
+  .contact-sub { font-size: 12.5px; color: var(--text-muted); margin-top: 2px; }
+
+  .dial-list {
+    list-style: none;
+    display: grid;
+    gap: 10px;
+    padding: 16px;
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+  .dial-item {
+    background: var(--surface-soft);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .dial-item strong { color: var(--text); display: block; margin-bottom: 2px; }
+  .dial-code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 12.5px;
+    color: var(--primary-dark);
+    font-weight: 700;
+  }
 
   /* Checklist Tab */
   .progress-wrap {
-    padding: 16px;
+    padding: 14px 16px;
     background: var(--surface-soft);
     border-bottom: 1px solid var(--border);
   }
@@ -602,6 +646,15 @@
     background: linear-gradient(90deg, #0EA5E9, #10B981);
     width: 0%;
     transition: width 0.25s ease;
+  }
+  .browser-tip {
+    margin-top: 9px;
+    font-size: 12px;
+    color: #92400E;
+    background: #FFFBEB;
+    border: 1px solid #FDE68A;
+    border-radius: 8px;
+    padding: 7px 10px;
   }
   .check-group { padding: 14px 16px; border-bottom: 1px solid var(--border); }
   .check-group:last-child { border-bottom: none; }
@@ -675,9 +728,6 @@
     box-shadow: var(--shadow-lg);
   }
   .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
-
-  /* Privacy Masked Text */
-  body.privacy-mode .phone-secret { filter: blur(5px); user-select: none; pointer-events: none; }
 </style>
 </head>
 <body>
@@ -689,21 +739,19 @@
         <span class="badge">✈️ 五福旅遊 27JK101ITK</span>
         <span class="badge">📅 2027/01/01 (五) – 01/04 (一)</span>
         <span class="badge">🕒 韓國快台灣 1 小時</span>
+        <span class="badge safe">🛡️ 公開安全版（已移除個人電話）</span>
       </div>
       <h1>濟州島 4 日互動旅遊地圖與行程指南</h1>
       <div class="hero-sub">史努比庭園・城山日出峰・山茶花之丘・龍蝦鮑魚四重奏（高雄小港直飛）</div>
-    </div>
-    <div class="hero-meta">
-      <button id="privacyToggle" class="privacy-btn" type="button">🔒 隱藏電話（截圖／分享模式）</button>
     </div>
   </div>
 </header>
 
 <nav class="nav-wrap" aria-label="主導覽">
   <div class="nav-inner">
-    <button class="nav-tab active" data-tab="map" type="button">🗺️ 互動地圖 &amp; 行程</button>
-    <button class="nav-tab" data-tab="flights" type="button">✈️ 班機 &amp; 住宿</button>
-    <button class="nav-tab" data-tab="checklist" type="button">🧳 行前清單 &amp; 須知</button>
+    <button class="nav-tab active" data-tab="map" type="button">🗺️ 地圖行程</button>
+    <button class="nav-tab" data-tab="flights" type="button">✈️ 班機住宿</button>
+    <button class="nav-tab" data-tab="checklist" type="button">🧳 行前須知</button>
   </div>
 </nav>
 
@@ -733,21 +781,25 @@
       <div class="card">
         <div class="filter-bar" id="dayFilterBar">
           <button class="day-btn active" data-day="all" type="button">全部 4 天</button>
-          <button class="day-btn" data-day="1" type="button"><span class="dot" style="background:var(--day1)"></span>Day 1 (1/1)</button>
-          <button class="day-btn" data-day="2" type="button"><span class="dot" style="background:var(--day2)"></span>Day 2 (1/2)</button>
-          <button class="day-btn" data-day="3" type="button"><span class="dot" style="background:var(--day3)"></span>Day 3 (1/3)</button>
-          <button class="day-btn" data-day="4" type="button"><span class="dot" style="background:var(--day4)"></span>Day 4 (1/4)</button>
+          <button class="day-btn" data-day="1" type="button"><span class="dot" style="background:var(--day1)"></span>Day 1</button>
+          <button class="day-btn" data-day="2" type="button"><span class="dot" style="background:var(--day2)"></span>Day 2</button>
+          <button class="day-btn" data-day="3" type="button"><span class="dot" style="background:var(--day3)"></span>Day 3</button>
+          <button class="day-btn" data-day="4" type="button"><span class="dot" style="background:var(--day4)"></span>Day 4</button>
           <button class="day-btn hotel-toggle active" id="toggleHotelsBtn" type="button">🏨 飯店</button>
         </div>
 
-        <div class="svg-stage">
-          <div class="map-controls">
-            <button class="map-ctrl-btn" id="zoomCityBtn" type="button">🔍 放大濟州市區</button>
+        <!-- Horizontal Map Controls Toolbar -->
+        <div class="map-toolbar">
+          <div class="map-toolbar-btns">
+            <button class="map-ctrl-btn" id="zoomCityBtn" type="button">🔍 濟州市區</button>
             <button class="map-ctrl-btn" id="zoomInBtn" type="button">＋ 放大</button>
             <button class="map-ctrl-btn" id="zoomOutBtn" type="button">－ 縮小</button>
-            <button class="map-ctrl-btn" id="zoomResetBtn" type="button">↺ 全島視角</button>
+            <button class="map-ctrl-btn" id="zoomResetBtn" type="button">↺ 全島</button>
           </div>
+          <span class="pan-hint" id="panHint">點擊標記查看詳情</span>
+        </div>
 
+        <div class="svg-stage" id="svgStage">
           <svg id="jejuMapSvg" viewBox="0 0 900 560" role="img" aria-label="濟州島 4 日互動旅遊向量地圖">
             <defs>
               <linearGradient id="islandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -779,16 +831,16 @@
             </g>
 
             <!-- Compass Rose -->
-            <g transform="translate(62, 68)" opacity="0.82">
-              <circle cx="0" cy="0" r="24" fill="rgba(255,255,255,0.65)" stroke="#0284C7" stroke-width="1.5"/>
-              <polygon points="0,-17 5,0 0,-4 -5,0" fill="#DC2626"/>
-              <polygon points="0,17 5,0 0,4 -5,0" fill="#475569"/>
-              <text x="0" y="-27" text-anchor="middle" font-size="11" font-weight="800" fill="#0369A1">N</text>
+            <g transform="translate(60, 66)" opacity="0.82">
+              <circle cx="0" cy="0" r="22" fill="rgba(255,255,255,0.65)" stroke="#0284C7" stroke-width="1.5"/>
+              <polygon points="0,-16 5,0 0,-4 -5,0" fill="#DC2626"/>
+              <polygon points="0,16 5,0 0,4 -5,0" fill="#475569"/>
+              <text x="0" y="-25" text-anchor="middle" font-size="11" font-weight="800" fill="#0369A1">N</text>
             </g>
 
             <!-- Biyangdo (West mini island) -->
-            <ellipse cx="145" cy="212" rx="11" ry="7" fill="#D9F99D" stroke="#65A30D" stroke-width="1.6"/>
-            <text x="122" y="200" font-size="10.5" fill="#0369A1" font-weight="700">飛揚島</text>
+            <ellipse cx="136" cy="216" rx="11" ry="7" fill="#D9F99D" stroke="#65A30D" stroke-width="1.6"/>
+            <text x="112" y="204" font-size="10.5" fill="#0369A1" font-weight="700">飛揚島</text>
 
             <!-- Udo Island (East mini island) -->
             <path d="M824 198 C836 190, 848 202, 845 216 C842 228, 828 232, 820 222 C815 214, 816 204, 824 198 Z"
@@ -797,53 +849,52 @@
 
             <!-- Jeju Main Island Handcrafted Silhouette -->
             <path d="
-              M 455 118
-              C 535 112, 625 116, 695 144
-              C 745 164, 792 192, 808 230
+              M 455 112
+              C 535 106, 625 112, 695 142
+              C 745 162, 792 192, 808 230
               C 818 254, 795 292, 766 322
               C 728 362, 668 394, 595 412
               C 518 430, 425 436, 338 430
               C 258 424, 186 410, 144 374
               C 108 344, 96 304, 114 268
-              C 134 228, 186 192, 248 164
-              C 312 135, 386 123, 455 118 Z"
+              C 134 228, 186 192, 248 162
+              C 312 132, 386 118, 455 112 Z"
               fill="url(#islandGrad)" stroke="#4D7C0F" stroke-width="2.6" filter="url(#islandShadow)"/>
 
             <!-- Coastal Ring Road Hint -->
             <path d="
-              M 455 130
-              C 530 125, 616 130, 682 156
-              C 732 175, 774 202, 788 232
+              M 455 124
+              C 530 119, 616 125, 682 153
+              C 732 173, 774 202, 788 232
               C 796 252, 776 286, 748 312
               C 712 346, 654 378, 586 396
               C 514 414, 426 420, 344 414
               C 268 408, 200 394, 160 362
               C 128 336, 118 302, 134 272
-              C 152 238, 200 204, 258 176
-              C 320 148, 390 135, 455 130 Z"
+              C 152 238, 200 202, 258 174
+              C 320 144, 390 130, 455 124 Z"
               fill="none" stroke="#84CC16" stroke-width="1.4" stroke-dasharray="4 5" opacity="0.7"/>
 
             <!-- Hallasan Winter Snow-Capped Illustration -->
-            <g transform="translate(455, 274)">
-              <ellipse cx="0" cy="24" rx="88" ry="30" fill="#84CC16" opacity="0.22"/>
-              <path d="M-66 22 Q-24 -28 0 -42 Q24 -28 66 22 Z" fill="url(#mountainGrad)" stroke="#4D7C0F" stroke-width="1.5"/>
-              <!-- Snow Cap -->
-              <path d="M-21 -16 Q-8 -32 0 -42 Q8 -32 21 -16 Q10 -9 0 -14 Q-10 -9 -21 -16 Z" fill="#FFFFFF"/>
+            <g transform="translate(460, 294)">
+              <ellipse cx="0" cy="24" rx="86" ry="28" fill="#84CC16" opacity="0.22"/>
+              <path d="M-64 22 Q-24 -28 0 -42 Q24 -28 64 22 Z" fill="url(#mountainGrad)" stroke="#4D7C0F" stroke-width="1.5"/>
+              <path d="M-20 -16 Q-8 -32 0 -42 Q8 -32 20 -16 Q10 -9 0 -14 Q-10 -9 -20 -16 Z" fill="#FFFFFF"/>
               <text x="0" y="42" text-anchor="middle" font-size="12.5" font-weight="800" fill="#365314">🏔️ 漢拏山 (1,947m)</text>
             </g>
 
             <!-- Region Watermark Labels -->
-            <g font-size="12" font-weight="700" fill="#3F6212" opacity="0.65">
-              <text x="412" y="106" text-anchor="middle">濟州市區</text>
-              <text x="236" y="160" text-anchor="middle">涯月邑</text>
-              <text x="664" y="164" text-anchor="middle">舊左邑</text>
-              <text x="790" y="268" text-anchor="middle">城山邑</text>
-              <text x="650" y="346" text-anchor="middle">表善面</text>
-              <text x="234" y="394" text-anchor="middle">安德面</text>
-              <text x="462" y="408" text-anchor="middle">西歸浦</text>
+            <g font-size="11.5" font-weight="700" fill="#3F6212" opacity="0.6">
+              <text x="430" y="88" text-anchor="middle">濟州市區</text>
+              <text x="208" y="160" text-anchor="middle">涯月邑</text>
+              <text x="664" y="156" text-anchor="middle">舊左邑</text>
+              <text x="790" y="274" text-anchor="middle">城山邑</text>
+              <text x="646" y="362" text-anchor="middle">表善面</text>
+              <text x="234" y="408" text-anchor="middle">安德面</text>
+              <text x="462" y="416" text-anchor="middle">西歸浦</text>
             </g>
 
-            <!-- Dynamic Routes & Markers injected by JS -->
+            <!-- Dynamic Routes & Markers -->
             <g id="routesLayer"></g>
             <g id="hotelsLayer"></g>
             <g id="markersLayer"></g>
@@ -856,7 +907,7 @@
             <div class="spot-detail-title" id="detailTitle">點擊地圖標記或右側行程查看詳情</div>
             <span class="spot-day-chip" id="detailDayChip" style="background: var(--primary);">互動地圖</span>
           </div>
-          <p class="spot-detail-desc" id="detailDesc">支援點擊「全部 4 天」或單日按鈕切換路線動畫，也可使用右上角「🔍 放大濟州市區」查看市區密集景點。</p>
+          <p class="spot-detail-desc" id="detailDesc">支援切換單日路線、放大後拖曳平移查看，也可在下方行程卡片直接點「導航」開啟 Google Maps。</p>
           <div class="spot-detail-actions" id="detailActions"></div>
         </div>
       </div>
@@ -865,7 +916,7 @@
       <div class="card">
         <div class="card-header">
           <div class="card-title">📋 每日行程與餐食安排</div>
-          <span style="font-size:12px; color:var(--text-light);">點擊景點與地圖雙向連動</span>
+          <span style="font-size:12px; color:var(--text-light);">點卡片看位置・點導航開地圖</span>
         </div>
         <div class="itinerary-scroll" id="itineraryList"></div>
       </div>
@@ -891,25 +942,21 @@
               <path d="M 0 1 L 10 5 L 0 9 z" fill="#10B981"/>
             </marker>
           </defs>
-          <!-- Taiwan Mini Silhouette -->
           <g transform="translate(130, 128)">
             <ellipse cx="0" cy="0" rx="22" ry="44" transform="rotate(16)" fill="#BBF7D0" stroke="#15803D" stroke-width="2"/>
             <circle cx="-4" cy="22" r="7" fill="#0284C7" stroke="#fff" stroke-width="2.5"/>
             <text x="0" y="64" text-anchor="middle" font-size="14" font-weight="800" fill="#0F172A">高雄小港機場 (KHH)</text>
             <text x="0" y="81" text-anchor="middle" font-size="11.5" fill="#475569">台灣時間 (UTC+8)</text>
           </g>
-          <!-- Jeju Mini Silhouette -->
           <g transform="translate(685, 92)">
             <ellipse cx="0" cy="0" rx="44" ry="24" transform="rotate(-10)" fill="#D9F99D" stroke="#4D7C0F" stroke-width="2"/>
             <circle cx="-4" cy="-8" r="7" fill="#F97316" stroke="#fff" stroke-width="2.5"/>
             <text x="0" y="48" text-anchor="middle" font-size="14" font-weight="800" fill="#0F172A">濟州國際機場 (CJU)</text>
             <text x="0" y="65" text-anchor="middle" font-size="11.5" fill="#475569">韓國時間 (UTC+9，快 1 小時)</text>
           </g>
-          <!-- Outbound Arc -->
           <path d="M 140 144 Q 405 12 672 80" fill="none" stroke="#0284C7" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#arrowBlue)"/>
           <rect x="305" y="28" width="210" height="30" rx="15" fill="#0284C7"/>
           <text x="410" y="47" text-anchor="middle" font-size="12.5" font-weight="800" fill="#fff">✈️ 去程 IT670｜1/1 16:00 → 19:30</text>
-          <!-- Return Arc -->
           <path d="M 670 98 Q 415 208 148 156" fill="none" stroke="#10B981" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#arrowGreen)"/>
           <rect x="305" y="154" width="210" height="30" rx="15" fill="#10B981"/>
           <text x="410" y="173" text-anchor="middle" font-size="12.5" font-weight="800" fill="#fff">✈️ 回程 IT671｜1/4 20:20 → 22:00</text>
@@ -992,7 +1039,7 @@
         <div class="hotel-addr">📍 554-6, AEWOLHAEAN-RO, AEWOL-EUP, JEJU CITY, JEJU, 63047 SOUTH KOREA（涯月邑海岸路）</div>
         <div class="spot-detail-actions">
           <button class="btn-link" type="button" onclick="copyText('554-6, AEWOLHAEAN-RO, AEWOL-EUP, JEJU CITY, JEJU, 63047 SOUTH KOREA')">📋 複製地址</button>
-          <a class="btn-soft phone-secret" href="tel:+82647999977">📞 +82-64-799-9977</a>
+          <a class="btn-soft" href="tel:+82647999977">📞 +82-64-799-9977</a>
           <a class="btn-soft" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=BENIKEA+HOTEL+JEJU+554-6+Aewolhaean-ro">🗺️ Google 地圖</a>
         </div>
       </div>
@@ -1003,48 +1050,70 @@
         <div class="hotel-addr">📍 126, Doryeong-ro, Jeju City, Jeju, 63118 South Korea（新濟州市區・鄰近蓮洞商圈）</div>
         <div class="spot-detail-actions">
           <button class="btn-link" type="button" onclick="copyText('126, Doryeong-ro, Jeju City, Jeju, 63118 South Korea')">📋 複製地址</button>
-          <a class="btn-soft phone-secret" href="tel:+82648030277">📞 +82-64-803-0277</a>
+          <a class="btn-soft" href="tel:+82648030277">📞 +82-64-803-0277</a>
           <a class="btn-soft" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Park+Side+Hotel+126+Doryeong-ro+Jeju">🗺️ Google 地圖</a>
         </div>
       </div>
     </div>
 
-    <!-- Emergency & Leader Contacts -->
-    <div class="card">
-      <div class="card-header">
-        <div class="card-title">📞 領隊、地接社與緊急聯絡資訊</div>
-        <span style="font-size:12px; color:var(--text-light);">出團人數：22 + 1 領隊</span>
+    <!-- Contacts & International Dialing -->
+    <div class="grid-2" style="align-items:start;">
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">📞 領隊與緊急聯絡資訊</div>
+          <span style="font-size:12px; color:var(--text-light);">出團人數：22 + 1 領隊</span>
+        </div>
+        <ul class="contact-list">
+          <li class="contact-row">
+            <div>
+              <div class="contact-title">🛡️ 領隊、送機人員與當地地接社電話</div>
+              <div class="contact-sub">因本網頁為公開分享版本，已移除所有個人姓名與手機號碼；請於出發前查閱 <strong>LINE 旅遊群組記事本</strong> 或 <strong>紙本行前說明會</strong>。</div>
+            </div>
+          </li>
+          <li class="contact-row">
+            <div>
+              <div class="contact-title">駐韓國台北代表部（官方總機）</div>
+              <div class="contact-sub">首爾市鍾路區世宗大路 149 號光化門大廈 6 樓</div>
+            </div>
+            <a class="btn-soft" href="tel:+82263296000">📞 +82-2-6329-6000</a>
+          </li>
+          <li class="contact-row">
+            <div>
+              <div class="contact-title">駐韓國台北代表部（急難救助專線）</div>
+              <div class="contact-sub">專供國人海外急難求助使用，非緊急事項請勿撥打</div>
+            </div>
+            <a class="btn-soft" style="color:#B91C1C; border-color:#FECACA; background:#FEF2F2;" href="tel:+821090802761">🆘 +82-10-9080-2761</a>
+          </li>
+        </ul>
       </div>
-      <ul class="contact-list">
-        <li class="contact-row">
-          <div>
-            <div class="contact-title">領隊：黃馨儀 小姐</div>
-            <div class="contact-sub">出發當日 14:00 於高雄小港機場台灣虎航櫃台接待</div>
-          </div>
-          <a class="btn-link phone-secret" href="tel:0911179886">📞 0911-179886</a>
-        </li>
-        <li class="contact-row">
-          <div>
-            <div class="contact-title">高雄小港機場送機人員</div>
-            <div class="contact-sub">若無法聯繫，緊急調度電話（桃園/松山）：<span class="phone-secret">0932-365-795</span></div>
-          </div>
-          <a class="btn-soft phone-secret" href="tel:0978506677">📞 0978-506-677</a>
-        </li>
-        <li class="contact-row">
-          <div>
-            <div class="contact-title">當地地接社：Vitamin Tour (유)비타민여행사</div>
-            <div class="contact-sub">緊急聯絡人：王培永 / 鄭珉浩｜地址：No.203, 38, Wollangbuk-gil, Jeju-si</div>
-          </div>
-          <a class="btn-soft phone-secret" href="tel:+82647118898">📞 +82-64-711-8898</a>
-        </li>
-        <li class="contact-row">
-          <div>
-            <div class="contact-title">駐韓國台北代表部（急難救助）</div>
-            <div class="contact-sub">首爾市鍾路區世宗大路 149 號光化門大廈 6 樓｜代表部總機：<span class="phone-secret">+82-2-6329-6000</span></div>
-          </div>
-          <a class="btn-soft phone-secret" style="color:#B91C1C; border-color:#FECACA; background:#FEF2F2;" href="tel:+821090802761">🆘 +82-10-9080-2761</a>
-        </li>
-      </ul>
+
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">☎️ 台灣 ↔ 韓國國際撥號方式</div>
+        </div>
+        <ul class="dial-list">
+          <li class="dial-item">
+            <strong>人在台灣 ➔ 撥打韓國市話（濟州區碼 064 去 0）</strong>
+            <div class="dial-code">002 + 82 + 64 + 電話號碼（手機可直接撥 +82-64-xxx-xxxx）</div>
+          </li>
+          <li class="dial-item">
+            <strong>人在台灣 ➔ 撥打韓國手機（010 去 0）</strong>
+            <div class="dial-code">002 + 82 + 10 + xxxx-xxxx（或 +82-10-xxxx-xxxx）</div>
+          </li>
+          <li class="dial-item">
+            <strong>人在韓國（韓國門號／市話）➔ 撥打台灣市話（區碼去 0）</strong>
+            <div class="dial-code">001 + 886 + 區碼(如高雄 7／台北 2) + 電話號碼</div>
+          </li>
+          <li class="dial-item">
+            <strong>人在韓國（韓國門號／市話）➔ 撥打台灣手機（09xx 去 0）</strong>
+            <div class="dial-code">001 + 886 + 9xx-xxx-xxx（或直接撥 +886-9xx-xxx-xxx）</div>
+          </li>
+          <li class="dial-item">
+            <strong>人在韓國（使用台灣門號原號漫遊）➔ 撥打韓國當地號碼</strong>
+            <div class="dial-code">直撥韓國市話或手機（例：064-799-9977／010-xxxx-xxxx）</div>
+          </li>
+        </ul>
+      </div>
     </div>
   </section>
 
@@ -1058,7 +1127,7 @@
 
     <div class="callout warn">
       <div class="callout-title">🛂 K-ETA 與入境資格提醒（出發前務必再確認）</div>
-      說明會文件記載台灣護照暫免 K-ETA 至 <strong>2026/12/31</strong>。本團出發日期為 <strong>2027/01/01</strong>，請於出發前主動向五福旅遊或領隊確認 2027 年是否延長免除或需事前申辦 K-ETA / 電子入境卡。
+      說明會文件記載台灣護照暫免 K-ETA 至 <strong>2026/12/31</strong>。本團出發日期為 <strong>2027/01/01</strong>，請於出發前主動向五福旅遊或領隊確認 2027 年是否延長免除或需事前申辦 K-ETA／電子入境卡。
     </div>
 
     <div class="callout info">
@@ -1075,16 +1144,19 @@
         </div>
         <div class="progress-wrap">
           <div class="progress-head">
-            <span>準備進度（自動儲存在本機瀏覽器）</span>
+            <span>準備進度（各自獨立儲存在本機）</span>
             <span id="progressText">0 / 0 (0%)</span>
           </div>
           <div class="progress-track">
             <div class="progress-fill" id="progressFill"></div>
           </div>
+          <div class="browser-tip">
+            💡 <strong>LINE 開啟提醒：</strong>勾選紀錄僅保存在您的手機瀏覽器中；若透過 LINE 內建瀏覽器開啟，關閉後紀錄可能會重置，建議點選右下角改用 <strong>Safari 或 Chrome</strong> 開啟。
+          </div>
         </div>
         <div id="checklistContainer"></div>
         <div class="add-item-bar">
-          <input type="text" id="newItemInput" placeholder="新增個人必帶物品（例如：常備胃藥、太陽眼鏡）">
+          <input type="text" id="newItemInput" placeholder="新增個人必帶物品（例如：常備胃藥、暖暖包）">
           <button class="btn-link" id="addItemBtn" type="button">＋ 新增</button>
         </div>
       </div>
@@ -1097,7 +1169,7 @@
         <div style="padding:16px; display:grid; gap:14px; font-size:13.5px; color:var(--text-muted);">
           <div>
             <strong style="color:var(--text);">🧥 冬季穿著與氣候（約 6°C ~ 10°C）</strong>
-            <p style="margin-top:4px;">濟州島海風強、冬季早晚偏冷，但車內與室內皆有暖氣，建議採<strong>洋蔥式穿法</strong>（保暖厚外套、發熱衣、圍巾、手套）。部分路段可能濕滑結冰，請穿<strong>厚底防滑防水鞋</strong>並攜帶雨具、保濕乳液與護唇膏。</p>
+            <p style="margin-top:4px;">濟州島海風強、冬季早晚偏冷，但車內與室內皆有暖氣，建議採<strong>洋蔥式穿法</strong>（防風厚外套、發熱衣、圍巾、手套）。部分路段可能濕滑結冰，請穿<strong>厚底防滑防水鞋</strong>並攜帶雨具、保濕乳液與護唇膏。</p>
           </div>
           <div>
             <strong style="color:var(--text);">🪥 飯店備品與環保政策</strong>
@@ -1184,13 +1256,14 @@ const DAYS_META = [
   }
 ];
 
+// Coordinates carefully spaced around Jeju City so markers & labels don't collide
 const SPOTS = [
   // DAY 1
   {
     id: 'd1-1', day: 1, order: 1,
     name: '濟州國際機場 (CJU)',
     short: '濟州機場',
-    x: 400, y: 144, labelDx: -10, labelDy: -18,
+    x: 392, y: 122, labelDx: -18, labelDy: -18,
     tags: ['IT670 19:30 抵達', '入境'],
     desc: '搭乘台灣虎航 IT670（16:00 高雄起飛）於韓國時間 19:30 抵達濟州國際機場，展開 4 天 3 夜冬季濟州之旅。',
     query: 'Jeju International Airport'
@@ -1199,7 +1272,7 @@ const SPOTS = [
     id: 'd1-2', day: 1, order: 2,
     name: '漢拏樹木園夜市',
     short: '樹木園夜市',
-    x: 394, y: 186, labelDx: -6, labelDy: 24,
+    x: 380, y: 222, labelDx: -4, labelDy: 24,
     tags: ['綜藝玩很大推薦', '露天餐車'],
     desc: '濟州市區人氣森林露天夜市，集結各式手作攤位、餐車小吃與燈飾夜景。（註：說明會紙本誤印為春川市，實際位於濟州市老衡洞漢拏樹木園旁）',
     query: 'Halla Arboretum Night Market Jeju'
@@ -1210,7 +1283,7 @@ const SPOTS = [
     id: 'd2-1', day: 2, order: 1,
     name: '史努比庭園 Snoopy Garden',
     short: '史努比庭園',
-    x: 682, y: 204, labelDx: 6, labelDy: -18,
+    x: 682, y: 196, labelDx: 6, labelDy: -18,
     tags: ['BTS 打卡點', '室內＋戶外'],
     desc: '2020 年開幕、佔地逾 8 萬平方米，包含室內「Garden House」五大主題展廳與戶外「Outdoor Garden」十一個花生漫畫場景，超好拍。',
     query: 'Snoopy Garden Jeju'
@@ -1219,7 +1292,7 @@ const SPOTS = [
     id: 'd2-2', day: 2, order: 2,
     name: '城山日出峰',
     short: '城山日出峰',
-    x: 786, y: 226, labelDx: -26, labelDy: -20,
+    x: 786, y: 228, labelDx: -26, labelDy: -20,
     tags: ['UNESCO 世界自然遺產', '火山口'],
     desc: '約 10 萬年前海底火山爆發形成，海拔 182 公尺，頂部擁有直徑 600 公尺的巨大火山口，沿步道登頂可俯瞰壯闊海景。（遇每月首週一公休將調整順序）',
     query: 'Seongsan Ilchulbong Jeju'
@@ -1228,7 +1301,7 @@ const SPOTS = [
     id: 'd2-3', day: 2, order: 3,
     name: '城邑民俗村',
     short: '城邑民俗村',
-    x: 676, y: 310, labelDx: 0, labelDy: 24,
+    x: 676, y: 318, labelDx: 0, labelDy: 24,
     tags: ['大長今拍攝地', '贈蜂蜜水／五味子茶'],
     desc: '保存 400 餘棟傳統茅草屋與石牆民宅，至今仍有居民生活。贈送每人蜂蜜水或五味子茶乙杯。（提醒：現場有解說並販售馬骨粉、蜂蜜與五味子茶）',
     query: 'Seongeup Folk Village Jeju'
@@ -1237,7 +1310,7 @@ const SPOTS = [
     id: 'd2-4', day: 2, order: 4,
     name: '松堂童話村主題花園 & 星巴克松堂公園 R 店',
     short: '松堂童話村・星巴克',
-    x: 626, y: 224, labelDx: -18, labelDy: -20,
+    x: 616, y: 226, labelDx: -16, labelDy: -20,
     tags: ['吉卜力專賣店', '韓國最大星巴克'],
     desc: '近三萬坪開放式火山奇岩庭園，內含 20 多處主題花園、吉卜力周邊專賣店，以及 2 層樓 340 座位的星巴克松堂公園典藏 R 店（飲品自理）。',
     query: 'Starbucks The Jeju Songdang Park R'
@@ -1248,7 +1321,7 @@ const SPOTS = [
     id: 'd3-1', day: 3, order: 1,
     name: '人氣彩妝保養品專賣店',
     short: '時尚彩妝店',
-    x: 372, y: 162, labelDx: -46, labelDy: -16,
+    x: 342, y: 158, labelDx: -46, labelDy: -16,
     tags: ['購物站 40–60 分', '贈精美小禮品'],
     desc: '濟州市區人氣韓國彩妝保養專賣店，可選購流行保養品並獲贈精美小禮品（實際位置依當地導遊安排之配合門市為準）。',
     query: 'Jeju City Cosmetics Duty Free'
@@ -1257,7 +1330,7 @@ const SPOTS = [
     id: 'd3-2', day: 3, order: 2,
     name: '海苔博物館 ＋ 韓服體驗',
     short: '海苔館・韓服',
-    x: 332, y: 186, labelDx: -38, labelDy: 24,
+    x: 300, y: 214, labelDx: -38, labelDy: 24,
     tags: ['韓國傳統文化體驗'],
     desc: '參觀海苔製造流程、認識紫菜營養價值，並體驗穿著韓國傳統韓服拍照留念（實際場館依現場安排）。',
     query: 'Jeju Seaweed Museum'
@@ -1266,7 +1339,7 @@ const SPOTS = [
     id: 'd3-3', day: 3, order: 3,
     name: '漢潭海岸散步路 ＋ 涯月咖啡一條街',
     short: '涯月咖啡街',
-    x: 204, y: 224, labelDx: -14, labelDy: -18,
+    x: 184, y: 234, labelDx: -6, labelDy: -19,
     tags: ['孝利家民宿', '海景咖啡'],
     desc: '沿著碧藍海水與玄武岩礁石漫步，欣賞《孝利家民宿》與《心情好又暖》取景的海岸線，周邊林立各式人氣海景咖啡廳。',
     query: 'Handam Coastal Walk Aewol Jeju'
@@ -1275,7 +1348,7 @@ const SPOTS = [
     id: 'd3-4', day: 3, order: 4,
     name: 'O\'Sulloc 雪綠茶博物館 ＋ innisfree 玻璃小屋',
     short: '雪綠茶博物館',
-    x: 214, y: 342, labelDx: -16, labelDy: -18,
+    x: 204, y: 344, labelDx: -10, labelDy: -18,
     tags: ['潤娥廣告拍攝地', '抹茶甜點'],
     desc: '廣闊翠綠茶園與茶文化展館，可品嚐招牌綠茶霜淇淋與蛋糕，旁有自然系 innisfree 濟州玻璃小屋可逛。',
     query: 'Osulloc Tea Museum Jeju'
@@ -1284,7 +1357,7 @@ const SPOTS = [
     id: 'd3-5', day: 3, order: 5,
     name: '山茶花之丘 Camellia Hill',
     short: '山茶花之丘',
-    x: 294, y: 368, labelDx: 10, labelDy: 24,
+    x: 294, y: 374, labelDx: 10, labelDy: 24,
     tags: ['冬季山茶花季', '網美花園'],
     desc: '佔地 172,000 平方公尺，匯聚 500 多種、6,000 多株山茶花樹，1 月正值冬季山茶花盛開時節，是絕佳美拍秘密花園。',
     query: 'Camellia Hill Jeju'
@@ -1295,7 +1368,7 @@ const SPOTS = [
     id: 'd4-1', day: 4, order: 1,
     name: 'Paik\'s Coffee（贈咖啡乙杯）＋ 蓮洞購物商圈',
     short: '蓮洞商圈・Paik\'s',
-    x: 416, y: 174, labelDx: 48, labelDy: 14,
+    x: 432, y: 204, labelDx: 44, labelDy: 20,
     tags: ['贈咖啡乙杯', '寶健路步行街'],
     desc: '品嚐白種元品牌咖啡廳 Paik\'s Coffee，並自由漫步有「濟州明洞」之稱的 450 公尺無車蓮洞時尚步行街（蓮洞 7 路）。',
     query: 'Nuwemaru Street Yeondong Jeju'
@@ -1304,7 +1377,7 @@ const SPOTS = [
     id: 'd4-2', day: 4, order: 2,
     name: '觀德亭 ＋ 濟州牧官衙',
     short: '觀德亭・牧官衙',
-    x: 446, y: 138, labelDx: 42, labelDy: -18,
+    x: 472, y: 126, labelDx: 28, labelDy: -18,
     tags: ['《苦盡柑來遇見你》拍攝地', '朝鮮古蹟'],
     desc: '建於 1448 年的濟州現存最古建築「觀德亭」與朝鮮時代濟州行政中心「牧官衙」，感受百年歷史與人氣韓劇場景。',
     query: 'Jeju Mok Gwana Gwandeokjeong'
@@ -1313,7 +1386,7 @@ const SPOTS = [
     id: 'd4-3', day: 4, order: 3,
     name: '中央地下街 ＋ 七星通大學街 ＋ 東門市場',
     short: '東門市場・地下街',
-    x: 472, y: 152, labelDx: 56, labelDy: 10,
+    x: 518, y: 158, labelDx: 52, labelDy: 10,
     tags: ['傳統市集', '伴手禮採買'],
     desc: '1945 年形成的濟州指標傳統市場與周邊商圈，一次買齊橘子巧克力、黑豬肉乾與特色伴手禮，隨後前往機場搭乘 20:20 IT671 返抵高雄。',
     query: 'Jeju Dongmun Traditional Market'
@@ -1325,7 +1398,7 @@ const HOTELS = [
     id: 'h1',
     name: 'BENIKEA HOTEL JEJU',
     nights: 'Day 1–2 住宿',
-    x: 266, y: 186,
+    x: 244, y: 184, labelDx: -14, labelDy: -17,
     desc: '位於涯月邑海岸路，第 1、2 晚連住兩晚（1/1、1/2）。電話：+82-64-799-9977',
     query: 'BENIKEA HOTEL JEJU 554-6 Aewolhaean-ro'
   },
@@ -1333,7 +1406,7 @@ const HOTELS = [
     id: 'h2',
     name: 'PARK SIDE HOTEL',
     nights: 'Day 3 住宿',
-    x: 422, y: 160,
+    x: 416, y: 164, labelDx: 44, labelDy: -14,
     desc: '位於新濟州市區道令路，鄰近蓮洞購物商圈，第 3 晚入住（1/3）。電話：+82-64-803-0277',
     query: 'Park Side Hotel 126 Doryeong-ro Jeju'
   }
@@ -1383,38 +1456,90 @@ let selectedId = 'd1-1';
 let viewBox = { x: 0, y: 0, w: 900, h: 560 };
 
 const svg = document.getElementById('jejuMapSvg');
+const svgStage = document.getElementById('svgStage');
+const panHint = document.getElementById('panHint');
 const routesLayer = document.getElementById('routesLayer');
 const hotelsLayer = document.getElementById('hotelsLayer');
 const markersLayer = document.getElementById('markersLayer');
 const itineraryList = document.getElementById('itineraryList');
 
-// ==================== MAP RENDERING ====================
+// ==================== MAP ZOOM & DRAG PAN ====================
 function applyViewBox() {
   svg.setAttribute('viewBox', `${viewBox.x} ${viewBox.y} ${viewBox.w} ${viewBox.h}`);
+  const zoomed = viewBox.w < 899;
+  svgStage.classList.toggle('can-pan', zoomed);
+  panHint.textContent = zoomed ? '👆 拖曳地圖可平移查看' : '點擊標記查看詳情';
+}
+
+function clampViewBox(x, y, w, h) {
+  return {
+    x: Math.max(0, Math.min(900 - w, x)),
+    y: Math.max(0, Math.min(560 - h, y)),
+    w,
+    h
+  };
 }
 
 function zoomAt(factor, cx = viewBox.x + viewBox.w / 2, cy = viewBox.y + viewBox.h / 2) {
   const newW = Math.min(900, Math.max(260, viewBox.w * factor));
   const newH = newW * (560 / 900);
-  let newX = cx - (cx - viewBox.x) * (newW / viewBox.w);
-  let newY = cy - (cy - viewBox.y) * (newH / viewBox.h);
-  newX = Math.max(0, Math.min(900 - newW, newX));
-  newY = Math.max(0, Math.min(560 - newH, newY));
-  viewBox = { x: newX, y: newY, w: newW, h: newH };
+  const newX = cx - (cx - viewBox.x) * (newW / viewBox.w);
+  const newY = cy - (cy - viewBox.y) * (newH / viewBox.h);
+  viewBox = clampViewBox(newX, newY, newW, newH);
   applyViewBox();
 }
 
-document.getElementById('zoomInBtn').addEventListener('click', () => zoomAt(0.75));
-document.getElementById('zoomOutBtn').addEventListener('click', () => zoomAt(1.33));
+document.getElementById('zoomInBtn').addEventListener('click', () => zoomAt(0.74));
+document.getElementById('zoomOutBtn').addEventListener('click', () => zoomAt(1.35));
 document.getElementById('zoomResetBtn').addEventListener('click', () => {
   viewBox = { x: 0, y: 0, w: 900, h: 560 };
   applyViewBox();
 });
 document.getElementById('zoomCityBtn').addEventListener('click', () => {
-  // Focus neatly on Jeju City + Aewol cluster
-  viewBox = { x: 255, y: 82, w: 330, h: 205 };
+  viewBox = clampViewBox(235, 68, 360, 224);
   applyViewBox();
 });
+
+// Pointer drag-to-pan (mouse + touch when zoomed in)
+let isPointerDown = false;
+let hasDragged = false;
+let dragStartClient = { x: 0, y: 0 };
+let dragStartVB = { x: 0, y: 0 };
+
+svgStage.addEventListener('pointerdown', (e) => {
+  if (viewBox.w >= 899) return; // Full island view: let page scroll normally
+  isPointerDown = true;
+  hasDragged = false;
+  dragStartClient = { x: e.clientX, y: e.clientY };
+  dragStartVB = { x: viewBox.x, y: viewBox.y };
+});
+
+window.addEventListener('pointermove', (e) => {
+  if (!isPointerDown) return;
+  const dxPx = e.clientX - dragStartClient.x;
+  const dyPx = e.clientY - dragStartClient.y;
+  if (Math.hypot(dxPx, dyPx) > 6) {
+    hasDragged = true;
+    svgStage.classList.add('dragging');
+  }
+  if (!hasDragged) return;
+  const rect = svg.getBoundingClientRect();
+  if (!rect.width || !rect.height) return;
+  const dxSvg = (dxPx / rect.width) * viewBox.w;
+  const dySvg = (dyPx / rect.height) * viewBox.h;
+  viewBox = clampViewBox(dragStartVB.x - dxSvg, dragStartVB.y - dySvg, viewBox.w, viewBox.h);
+  applyViewBox();
+});
+
+function endDrag() {
+  if (!isPointerDown) return;
+  isPointerDown = false;
+  svgStage.classList.remove('dragging');
+  // Small delay so marker click listener can check hasDragged
+  setTimeout(() => { hasDragged = false; }, 40);
+}
+window.addEventListener('pointerup', endDrag);
+window.addEventListener('pointercancel', endDrag);
 
 function createSvgEl(tag, attrs = {}) {
   const el = document.createElementNS('http://www.w3.org/2000/svg', tag);
@@ -1422,6 +1547,7 @@ function createSvgEl(tag, attrs = {}) {
   return el;
 }
 
+// ==================== MAP RENDERING ====================
 function renderMap() {
   routesLayer.innerHTML = '';
   hotelsLayer.innerHTML = '';
@@ -1429,55 +1555,53 @@ function renderMap() {
 
   const daysToShow = currentDay === 'all' ? [1, 2, 3, 4] : [Number(currentDay)];
 
-  // 1. Draw Animated Routes per Day
+  // 1. Animated Routes per Day
   daysToShow.forEach(d => {
     const daySpots = SPOTS.filter(s => s.day === d);
     if (daySpots.length < 2) return;
-    let pts = daySpots.map(s => `${s.x},${s.y}`);
-    // Connect Day 1 to Benikea, Day 4 back to Airport for clear visual flow
+    const pts = daySpots.map(s => `${s.x},${s.y}`);
     if (d === 1) pts.push(`${HOTELS[0].x},${HOTELS[0].y}`);
     if (d === 4) pts.push(`${SPOTS[0].x},${SPOTS[0].y}`);
 
-    const pathD = 'M ' + pts.join(' L ');
     const path = createSvgEl('path', {
-      d: pathD,
+      d: 'M ' + pts.join(' L '),
       class: 'route-path',
       stroke: DAY_COLORS[d]
     });
     routesLayer.appendChild(path);
   });
 
-  // 2. Draw Hotels
+  // 2. Hotels
   if (showHotels) {
     HOTELS.forEach(h => {
       const g = createSvgEl('g', {
         class: `map-marker ${selectedId === h.id ? 'selected' : ''}`,
         transform: `translate(${h.x}, ${h.y})`
       });
-      const pulse = createSvgEl('circle', { r: 14, class: 'marker-pulse', stroke: '#7C3AED' });
+      const pulse = createSvgEl('circle', { r: 13, class: 'marker-pulse', stroke: '#7C3AED' });
       const rect = createSvgEl('rect', {
-        x: -11, y: -11, width: 22, height: 22, rx: 6,
+        x: -10.5, y: -10.5, width: 21, height: 21, rx: 6,
         fill: '#7C3AED', stroke: '#FFFFFF', 'stroke-width': 2.2,
         filter: 'url(#pinShadow)', class: 'pin-circle'
       });
       const txt = createSvgEl('text', {
-        x: 0, y: 4.5, 'text-anchor': 'middle', 'font-size': '12', fill: '#fff', 'font-weight': '800'
+        x: 0, y: 4.5, 'text-anchor': 'middle', 'font-size': '11.5', fill: '#fff', 'font-weight': '800'
       });
       txt.textContent = 'H';
 
       const lbl = createSvgEl('text', {
-        x: 0, y: -16, 'text-anchor': 'middle', 'font-size': '10.5', 'font-weight': '800',
-        fill: '#5B21B6', stroke: '#FFFFFF', 'stroke-width': 3, 'paint-order': 'stroke'
+        x: h.labelDx, y: h.labelDy, 'text-anchor': 'middle', 'font-size': '10', 'font-weight': '800',
+        fill: '#5B21B6', stroke: '#FFFFFF', 'stroke-width': 3.2, 'paint-order': 'stroke'
       });
       lbl.textContent = h.id === 'h1' ? '🏨 BENIKEA' : '🏨 PARK SIDE';
 
       g.append(pulse, rect, txt, lbl);
-      g.addEventListener('click', () => selectHotel(h.id));
+      g.addEventListener('click', () => { if (!hasDragged) selectHotel(h.id); });
       hotelsLayer.appendChild(g);
     });
   }
 
-  // 3. Draw Spot Markers
+  // 3. Spot Markers
   const visibleSpots = SPOTS.filter(s => daysToShow.includes(s.day));
   visibleSpots.forEach(s => {
     const color = DAY_COLORS[s.day];
@@ -1487,9 +1611,9 @@ function renderMap() {
       transform: `translate(${s.x}, ${s.y})`
     });
 
-    const pulse = createSvgEl('circle', { r: 14, class: 'marker-pulse', stroke: color });
+    const pulse = createSvgEl('circle', { r: 13, class: 'marker-pulse', stroke: color });
     const circle = createSvgEl('circle', {
-      r: isSel ? 14 : 11.5,
+      r: isSel ? 13.5 : 11,
       fill: color,
       stroke: '#FFFFFF',
       'stroke-width': isSel ? 3 : 2.2,
@@ -1499,7 +1623,7 @@ function renderMap() {
     const num = createSvgEl('text', {
       x: 0, y: 4,
       'text-anchor': 'middle',
-      'font-size': isSel ? '11.5' : '10.5',
+      'font-size': isSel ? '11' : '10',
       'font-weight': '800',
       fill: '#FFFFFF'
     });
@@ -1509,7 +1633,7 @@ function renderMap() {
       x: s.labelDx,
       y: s.labelDy,
       'text-anchor': 'middle',
-      'font-size': isSel ? '12' : '10.5',
+      'font-size': isSel ? '11.5' : '10.2',
       'font-weight': '800',
       fill: '#0F172A',
       stroke: '#FFFFFF',
@@ -1519,7 +1643,7 @@ function renderMap() {
     label.textContent = s.short;
 
     g.append(pulse, circle, num, label);
-    g.addEventListener('click', () => selectSpot(s.id, true));
+    g.addEventListener('click', () => { if (!hasDragged) selectSpot(s.id, true); });
     markersLayer.appendChild(g);
   });
 }
@@ -1543,18 +1667,29 @@ function renderItinerary() {
     sec.appendChild(head);
 
     daySpots.forEach(s => {
+      const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.query)}`;
       const card = document.createElement('div');
       card.className = `spot-item ${selectedId === s.id ? 'active' : ''}`;
       card.dataset.spotId = s.id;
       card.innerHTML = `
         <div class="spot-num" style="background:${DAY_COLORS[d]}">${s.order}</div>
         <div class="spot-info">
-          <div class="spot-name">${s.name}</div>
+          <div class="spot-top-row">
+            <div class="spot-name">${s.name}</div>
+            <a class="spot-mini-nav" href="${mapsUrl}" target="_blank" rel="noopener" onclick="event.stopPropagation()">🗺️ 導航</a>
+          </div>
           <div class="spot-tag-row">${s.tags.map(t => `<span class="mini-tag">${t}</span>`).join('')}</div>
           <div class="spot-brief">${s.desc}</div>
         </div>
       `;
-      card.addEventListener('click', () => selectSpot(s.id, false));
+      card.addEventListener('click', () => {
+        selectSpot(s.id, false);
+        // On mobile stacked layout, smoothly pan map view toward selected spot if zoomed in
+        if (viewBox.w < 899) {
+          viewBox = clampViewBox(s.x - viewBox.w / 2, s.y - viewBox.h / 2, viewBox.w, viewBox.h);
+          applyViewBox();
+        }
+      });
       sec.appendChild(card);
     });
 
@@ -1644,15 +1779,6 @@ document.querySelectorAll('.nav-tab').forEach(tab => {
     document.getElementById('tab-' + tab.dataset.tab).classList.add('active');
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
-});
-
-// ==================== PRIVACY MODE ====================
-document.getElementById('privacyToggle').addEventListener('click', function () {
-  document.body.classList.toggle('privacy-mode');
-  const active = document.body.classList.contains('privacy-mode');
-  this.classList.toggle('active', active);
-  this.textContent = active ? '🔓 已隱藏電話（點擊恢復）' : '🔒 隱藏電話（截圖／分享模式）';
-  showToast(active ? '已模糊隱藏個人與緊急聯絡電話' : '已恢復顯示電話號碼');
 });
 
 // ==================== CHECKLIST (localStorage) ====================
@@ -1771,6 +1897,7 @@ function fallbackCopy(text) {
 }
 
 // ==================== INIT ====================
+applyViewBox();
 renderMap();
 renderItinerary();
 selectSpot('d1-1', false);
